@@ -1,0 +1,11 @@
+packages:
+  - apps/*
+  - packages/*
+
+allowBuilds:
+  esbuild: true
+  '@parcel/watcher': false
+  '@scarf/scarf': false
+
+minimumReleaseAgeExclude:
+  - lucide-react@1.96.0

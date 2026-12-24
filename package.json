@@ -1,0 +1,22 @@
+{
+  "name": "concert-ticketing",
+  "private": true,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "db:up": "docker compose up -d --wait",
+    "db:down": "docker compose down",
+    "db:setup": "pnpm --filter @ticketing/api db:setup",
+    "db:reset": "pnpm --filter @ticketing/api db:reset",
+    "dev": "pnpm -r --parallel dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "format": "prettier --write ."
+  },
+  "packageManager": "pnpm@12.30.1",
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}
